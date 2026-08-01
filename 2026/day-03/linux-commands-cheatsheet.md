@@ -6,18 +6,18 @@
 
 # File System
 
-| Command | Usage |
-|---------|-------|
-| `pwd` | Show the current working directory. |
-| `ls` | List files and directories. |
-| `cd` | Change the current directory. |
-| `mkdir` | Create a new directory. |
-| `touch` | Create a new empty file. |
-| `cp` | Copy files or directories. |
-| `mv` | Move or rename files/directories. |
-| `rm` | Delete files or directories. |
-| `cat` | Display the contents of a file. |
-| `clear` | Clear the terminal screen. |
+| Command | Usage | Example|
+|---------|-------|--------|
+| `pwd` | Show the current working directory. | pwd |
+| `ls` | List files and directories. | ls -l |
+| `cd` | Change the current directory. | cd /path/to/folder |
+| `mkdir` | Create a new directory. | mkdir new_folder |
+| `touch` | Create a new empty file. | touch new_file.txt
+| `cp` | Copy files or directories. | cp original.txt copy_of_file.txt |
+| `mv` | Move or rename files/directories. | mv old_name.txt new_name.txt |
+| `rm` | Delete files or directories. | rm file.txt |
+| `cat` | Display the contents of a file. | cat file.txt |
+| `clear` | Clear the terminal screen. | clear |
 
 ---
 
