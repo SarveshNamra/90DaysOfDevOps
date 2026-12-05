@@ -28,10 +28,10 @@ tail -n 5 /etc/passwd
 
 | File | Permission Before | Permission After |
 |---|---|---|
-| `devops.txt` | [Actual permission] | `444` |
-| `notes.txt` | [Actual permission] | `640` |
-| `script.sh` | [Actual permission] | Owner execute permission added |
-| `project/` | N/A | `755` |
+| `devops.txt` | `644 (rw-r--r--)` | `444 (r--r--r--)` |
+| `notes.txt` | `644 (rw-r--r--)` | `640 (rw-r-----)` |
+| `script.sh` | `644 (rw-r--r--)` | `744 (rwxr--r--)` |
+| `project/` | N/A | `755 (rwxr-xr-x)` |
 
 ## Commands Used
 
